@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: smart-bus-backend
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+
+  - type: web
+    name: smart-bus-frontend
+    env: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run preview
+    plan: free
